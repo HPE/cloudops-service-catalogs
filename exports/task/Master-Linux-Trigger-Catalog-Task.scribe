@@ -6,11 +6,11 @@ resource "task" "Master-Linux-Trigger-Catalog-Task" {
   labels = [ "Master J" ]
   lastUpdated = "2026-06-11T05:47:57.000Z"
   options = [
+    { optionType = { code = "shell.sudo" }, value = "on" },
     {
       content = { uuid = "b21f2953-0347-499f-bba3-73de9f83a9e8" }
       optionType = { code = "script" }
-    },
-    { optionType = { code = "shell.sudo" }, value = "on" }
+    }
   ]
   resultType = "value"
   taskType = { code = "script" }
