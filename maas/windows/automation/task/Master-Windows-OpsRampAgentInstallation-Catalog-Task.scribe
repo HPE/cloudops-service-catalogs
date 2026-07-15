@@ -1,0 +1,19 @@
+resource "task" "Master-Windows-OpsRampAgentInstallation-Catalog-Task" {
+  name = "Master-Windows-OpsRampAgentInstallation-Catalog-Task"
+  uuid = "865f5660-01a7-47e2-bc3b-ceee3309c142"
+  dateCreated = "2026-06-10T15:08:18.000Z"
+  executeTarget = "resource"
+  lastUpdated = "2026-06-22T11:41:04.000Z"
+  options = [
+    {
+      content = { uuid = "03a44824-8e94-43d8-adb8-368e8c468da5" }
+      optionType = { code = "script" }
+    },
+    {
+      optionType = { code = "winrm.powershellVersion" }
+      value = "5.0"
+    }
+  ]
+  taskType = { code = "winrmTask" }
+  visibility = "public"
+}
