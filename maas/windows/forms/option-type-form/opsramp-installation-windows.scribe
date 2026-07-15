@@ -1,0 +1,75 @@
+resource "option-type-form" "opsramp-installation-windows" {
+  code = "opsramp-installation-windows"
+  name = "OpsRamp Installation -  Windows"
+  uuid = "f8a5e649-7e0f-46a2-b242-2a0be44b8310"
+  options = [
+    {
+      code = "22872e38-4900-46a8-a3c0-9e8aee27dfb2"
+      name = "22872e38-4900-46a8-a3c0-9e8aee27dfb2"
+      uuid = "eccd1781-27f6-4673-a8c4-58620e760576"
+      config = {
+        addon = ""
+        addonPosition = ""
+        allowReadonly = false
+        retainDefault = false
+      }
+      fieldContext = "config.customOptions"
+      fieldLabel = "Group"
+      fieldName = "groupid"
+      formField = true
+      required = true
+      type = "group"
+    },
+    {
+      code = "26c46396-4def-41c5-9db9-b97d879df260"
+      name = "26c46396-4def-41c5-9db9-b97d879df260"
+      uuid = "1dbce330-b6b5-4614-ab23-a59070db11b3"
+      config = {
+        addon = ""
+        addonPosition = ""
+        cloudType = ""
+        filterResource = false
+        group = "22872e38-4900-46a8-a3c0-9e8aee27dfb2"
+        groupFieldType = "field"
+        groupId = ""
+        instanceTypeCode = ""
+        instanceTypeFieldCode = "a0f3e171-ad8a-40f5-bfa2-b3401d443d9d"
+        instanceTypeFieldType = "field"
+        retainDefault = false
+      }
+      defaultValue = "2"
+      displayOrder = 1
+      fieldContext = "config.customOptions"
+      fieldLabel = "Target Cloud"
+      fieldName = "cloudid"
+      formField = true
+      isLocked = true
+      required = true
+      type = "cloud"
+    },
+    {
+      code = "a0f3e171-ad8a-40f5-bfa2-b3401d443d9d"
+      name = "a0f3e171-ad8a-40f5-bfa2-b3401d443d9d"
+      uuid = "088cb92f-22a2-40a9-a279-37a3197a4c4b"
+      config = {
+        addon = ""
+        addonPosition = ""
+        defaultValue = ""
+        multiSelect = false
+        retainDefault = false
+        sortable = false
+      }
+      dependsOnCode = "cloudid"
+      displayOrder = 2
+      fieldContext = "config.customOptions"
+      fieldLabel = "Select Instance"
+      fieldName = "instid"
+      formField = true
+      helpBlock = "HVM VMs where OR was not installed during provisioning will be fetched."
+      optionList = { name = "Get Windows VM from Master" }
+      optionSource = "list"
+      required = true
+      type = "select"
+    }
+  ]
+}
