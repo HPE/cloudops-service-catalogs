@@ -12,7 +12,7 @@ SERVER_URL="<%=cypher.read('secret/url')%>"
 INTEGRATION_ID="<%=cypher.read('secret/Integration-id')%>"
 LOG_VERIFY="false"
 
-DEB_URL="https://10.42.128.21/public-archives/download/OpsRampAgentBucket/opsramp-agent_20.0.0-1_amd64.deb"
+DEB_URL="<%=cypher.read('secret/opsramp/linux/agent-download-url')%>"
 DEB_FILE="/tmp/opsramp-agent_20.0.0-1_amd64.deb"
 
 MAX_WAIT=120
@@ -22,7 +22,7 @@ WAITED=0
 # ----------------------------------------------------
 # Validate required values
 # ----------------------------------------------------
-if [[ -z "${API_KEY}" || -z "${SECRET_KEY}" || -z "${SERVER_URL}" || -z "${INTEGRATION_ID}" ]]; then
+if [[ -z "${API_KEY}" || -z "${SECRET_KEY}" || -z "${SERVER_URL}" || -z "${INTEGRATION_ID}" || -z "${DEB_URL}" ]]; then
   echo "ERROR: Missing required configuration values."
   exit 1
 fi
