@@ -1,0 +1,47 @@
+resource "option-type-list" "Get Windows VM from Master" {
+  name = "Get Windows VM from Master"
+  uuid = "d0e81b36-4f7e-4bab-99e1-b20278c72044"
+  apiType = "morpheus"
+  config = "{\"sourceHeaders\":[]}"
+  description = "Get Windows VM which are not having \"windowsonly\" tag"
+  ignoreSSLErrors = true
+  injectExecutionLeaseAuth = true
+  labels = [ "Master J" ]
+  realTime = true
+  sourceUrl = "https://<MORPHEUS_MANAGER>/api/instances?status=running"
+  translationScript = <<EOFSCRIBE
+results = [];
+
+if (data && data.instances) {
+  for (var i = 0; i < data.instances.length; i++) {
+    var vm = data.instances[i];
+
+    var hasOnlyWindows = false;
+
+    if (vm.labels) {
+      for (var j = 0; j < vm.labels.length; j++) {
+        if (vm.labels[j] == "windowsonly") {
+          hasOnlyWindows = true;
+        }
+      }
+    }
+
+    if (
+      vm.status &&
+      vm.status.toLowerCase() === "running" &&
+      vm.config &&
+      vm.config.imageId == 211 &&
+      vm.cloud &&
+      vm.cloud.id == 3 &&
+      !hasOnlyWindows
+    ) {
+      results.push({
+        name: vm.name,
+        value: vm.id
+      });
+    }
+  }
+}
+EOFSCRIBE
+  visibility = "public"
+}
