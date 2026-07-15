@@ -1,0 +1,20 @@
+resource "task" "OpsRamp-Windows-Installation-Post-Provisioning" {
+  name = "OpsRamp-Windows-Installation-Post-Provisioning"
+  uuid = "7ab69145-e474-4898-b60f-4e3f2c64bffd"
+  dateCreated = "2026-06-09T10:18:36.000Z"
+  executeTarget = "resource"
+  labels = [ "Master J" ]
+  lastUpdated = "2026-06-09T10:18:36.000Z"
+  options = [
+    {
+      optionType = { code = "winrm.powershellVersion" }
+      value = "5.0"
+    },
+    {
+      content = { uuid = "30ba60aa-bbef-4d18-899b-d4ff5705c060" }
+      optionType = { code = "script" }
+    }
+  ]
+  taskType = { code = "winrmTask" }
+  visibility = "public"
+}
