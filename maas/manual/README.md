@@ -15,7 +15,7 @@ manual/
 │   └── Master-Linux-Trigger-Catalog-Task.sh
 └── windows/
     ├── Master-Windows-OpsRampAgentInstallation-Catalog-Task.ps1
-    └── Master-Windows-Trigger-Catalog-Task.ps1
+    └── Master-Windows-Trigger-Catalog-Task.sh
 ```
 
 ---
@@ -181,7 +181,7 @@ Configure:
 Open:
 
 ```
-maas/manual/windows/Master-Windows-Trigger-Catalog-Task.ps1
+maas/manual/windows/Master-Windows-Trigger-Catalog-Task.sh
 ```
 
 Copy the entire script and paste it into the **Script** section.
