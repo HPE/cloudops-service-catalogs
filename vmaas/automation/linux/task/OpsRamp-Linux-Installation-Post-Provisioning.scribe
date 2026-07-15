@@ -1,0 +1,18 @@
+resource "task" "OpsRamp-Linux-Installation-Post-Provisioning" {
+  name = "OpsRamp-Linux-Installation-Post-Provisioning"
+  uuid = "a803573d-4c69-46d4-b328-72c47bd475ba"
+  dateCreated = "2026-06-09T10:15:59.000Z"
+  executeTarget = "resource"
+  labels = [ "Master J" ]
+  lastUpdated = "2026-06-09T10:15:59.000Z"
+  options = [
+    {
+      content = { uuid = "4d9e2188-b96c-4092-912c-e57338a7b0df" }
+      optionType = { code = "script" }
+    },
+    { optionType = { code = "shell.sudo" }, value = "on" }
+  ]
+  resultType = "keyValue"
+  taskType = { code = "script" }
+  visibility = "public"
+}
