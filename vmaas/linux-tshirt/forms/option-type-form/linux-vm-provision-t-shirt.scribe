@@ -1,0 +1,169 @@
+resource "option-type-form" "linux-vm-provision-t-shirt" {
+  code = "linux-vm-provision-t-shirt"
+  name = "Linux-VM-Provision-t-shirt"
+  uuid = "4a2e8b2f-5b24-46c5-8b89-8a02af10dbd1"
+  options = [
+    {
+      code = "bb851e8a-3d32-4698-97ea-c62528407cdc"
+      name = "bb851e8a-3d32-4698-97ea-c62528407cdc"
+      uuid = "150268dd-7d30-41b5-aca1-d53a9a4f58ff"
+      config = {
+        addon = ""
+        addonPosition = ""
+        allowReadonly = false
+        retainDefault = false
+      }
+      fieldContext = "config.customOptions"
+      fieldLabel = "Group Name"
+      fieldName = "group_name"
+      formField = true
+      refCode = "bb851e8a-3d32-4698-97ea-c62528407cdc"
+      required = true
+      type = "group"
+    },
+    {
+      code = "86fd9689-3102-4a89-bbe7-3ee5cb3303fc"
+      name = "86fd9689-3102-4a89-bbe7-3ee5cb3303fc"
+      uuid = "77520c29-5692-46d6-8c29-b08ef8ea4453"
+      config = {
+        addon = ""
+        addonPosition = ""
+        cloudType = ""
+        filterResource = false
+        group = "bb851e8a-3d32-4698-97ea-c62528407cdc"
+        groupFieldType = "field"
+        groupId = ""
+        instanceTypeCode = ""
+        instanceTypeFieldCode = ""
+        instanceTypeFieldType = "field"
+        retainDefault = false
+      }
+      displayOrder = 1
+      fieldContext = "config.customOptions"
+      fieldLabel = "Target Cloud"
+      fieldName = "cloudid"
+      formField = true
+      isLocked = true
+      placeHolder = "Private Cloud Name"
+      refCode = "86fd9689-3102-4a89-bbe7-3ee5cb3303fc"
+      required = true
+      type = "cloud"
+    },
+    {
+      code = "029728ad-df8e-44ac-a2a0-6fb34f91a112"
+      name = "029728ad-df8e-44ac-a2a0-6fb34f91a112"
+      uuid = "5fde0454-cb63-461f-a476-6506f4b32627"
+      config = {
+        cloudField = "86fd9689-3102-4a89-bbe7-3ee5cb3303fc"
+        cloudFieldType = "field"
+        cloudId = ""
+        groupField = "bb851e8a-3d32-4698-97ea-c62528407cdc"
+        groupFieldType = "field"
+        groupId = ""
+        instanceTypeCode = ""
+        instanceTypeFieldCode = ""
+        instanceTypeFieldType = "field"
+      }
+      defaultValue = "252"
+      displayOrder = 2
+      fieldContext = "config.customOptions"
+      fieldLabel = "layout"
+      fieldName = "layoutId"
+      formField = true
+      isHidden = true
+      refCode = "029728ad-df8e-44ac-a2a0-6fb34f91a112"
+      type = "layout"
+    },
+    {
+      code = "9fa0aa8b-56c3-47f0-8b20-d063d8ce5537"
+      name = "9fa0aa8b-56c3-47f0-8b20-d063d8ce5537"
+      uuid = "7073664c-719e-4d19-bcd4-3af196c29cc5"
+      config = {
+        cloudField = "86fd9689-3102-4a89-bbe7-3ee5cb3303fc"
+        cloudFieldType = "field"
+        cloudId = ""
+        groupField = "bb851e8a-3d32-4698-97ea-c62528407cdc"
+        groupFieldType = "field"
+        groupId = ""
+        layoutField = "029728ad-df8e-44ac-a2a0-6fb34f91a112"
+        layoutFieldType = "field"
+        layoutId = ""
+        planField = ""
+        planFieldType = "field"
+        planId = ""
+      }
+      displayOrder = 3
+      fieldContext = "config.customOptions"
+      fieldLabel = "Resource Pool"
+      fieldName = "resourcePool"
+      formField = true
+      isHidden = true
+      refCode = "9fa0aa8b-56c3-47f0-8b20-d063d8ce5537"
+      required = true
+      type = "resourcePool"
+    },
+    {
+      code = "2c2f20f8-3103-4495-b496-cfaf91604960"
+      name = "2c2f20f8-3103-4495-b496-cfaf91604960"
+      uuid = "bb469b8c-d9d8-4c26-b26b-4e9b3aa24963"
+      config = {
+        addon = ""
+        addonPosition = ""
+        retainDefault = false
+      }
+      displayOrder = 4
+      fieldContext = "config.customOptions"
+      fieldLabel = "VM Name"
+      fieldName = "vmname"
+      formField = true
+      helpBlock = "Enter the name of the VM which should conform to the naming standards of the customer workload"
+      refCode = "2c2f20f8-3103-4495-b496-cfaf91604960"
+      required = true
+    },
+    {
+      code = "tshirtSL"
+      name = "tshirtSL"
+      uuid = "e4df2af9-9338-4391-a1c7-6c667c9bc66d"
+      config = {
+        addon = ""
+        addonPosition = ""
+        defaultValue = ""
+        multiSelect = false
+        retainDefault = false
+        sortable = false
+      }
+      displayOrder = 5
+      fieldContext = "config.customOptions"
+      fieldLabel = "Select T Shirt size for the Instance"
+      fieldName = "tshirtSL"
+      formField = true
+      optionList = { name = "Lin-std-tshirt" }
+      optionSource = "list"
+      refCode = "tshirtSL"
+      required = true
+      type = "select"
+    },
+    {
+      code = "88de930d-334c-40f2-b198-f2fd13dbc481"
+      name = "88de930d-334c-40f2-b198-f2fd13dbc481"
+      uuid = "ee9aac53-7f27-43e2-9686-164843c33a2a"
+      config = {
+        addon = ""
+        addonPosition = ""
+        defaultValue = ""
+        multiSelect = false
+        retainDefault = false
+        sortable = false
+      }
+      displayOrder = 6
+      fieldContext = "config.customOptions"
+      fieldLabel = "Virtual Images"
+      fieldName = "virtImageL"
+      formField = true
+      optionList = { name = "Lin-virtual-images" }
+      optionSource = "list"
+      refCode = "88de930d-334c-40f2-b198-f2fd13dbc481"
+      type = "select"
+    }
+  ]
+}
