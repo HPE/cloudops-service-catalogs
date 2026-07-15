@@ -6,7 +6,7 @@ resource "option-type-list" "Lin-virtual-images" {
   ignoreSSLErrors = true
   injectExecutionLeaseAuth = true
   realTime = true
-  sourceUrl = "https://10.42.128.21/api/virtual-images?imageType=qcow2"
+  sourceUrl = "https://<MORPHEUS_MANAGER>/api/virtual-images?imageType=qcow2"
   translationScript = <<EOFSCRIBE
 for (var x = 0; x < data.virtualImages.length; x++) {
     var vi = data.virtualImages[x];   
