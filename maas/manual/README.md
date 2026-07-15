@@ -136,7 +136,7 @@ Open:
 maas/manual/linux/Master-Linux-Trigger-Catalog-Task.sh
 ```
 
-Copy the entire script and paste it into the **Script** section.
+Copy the entire script and paste it into the **Content** section.
 
 Save the task.
 
@@ -159,7 +159,7 @@ Open:
 maas/manual/linux/Master-Linux-OpsRampAgentInstallation-Catalog-Task.sh
 ```
 
-Copy the entire script and paste it into the **Script** section.
+Copy the entire script and paste it into the **Content** section.
 
 Save the task.
 
@@ -184,7 +184,7 @@ Open:
 maas/manual/windows/Master-Windows-Trigger-Catalog-Task.sh
 ```
 
-Copy the entire script and paste it into the **Script** section.
+Copy the entire script and paste it into the **Content** section.
 
 Save the task.
 
@@ -207,7 +207,7 @@ Open:
 maas/manual/windows/Master-Windows-OpsRampAgentInstallation-Catalog-Task.ps1
 ```
 
-Copy the entire script and paste it into the **Script** section.
+Copy the entire script and paste it into the **Content** section.
 
 Save the task.
 
