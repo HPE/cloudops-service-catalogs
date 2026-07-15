@@ -8,7 +8,7 @@ resource "option-type-list" "Get Windows VM from Master" {
   injectExecutionLeaseAuth = true
   labels = [ "Master J" ]
   realTime = true
-  sourceUrl = "https://10.42.128.21/api/instances?status=running"
+  sourceUrl = "https://<MORPHEUS_MANAGER>/api/instances?status=running"
   translationScript = <<EOFSCRIBE
 results = [];
 
