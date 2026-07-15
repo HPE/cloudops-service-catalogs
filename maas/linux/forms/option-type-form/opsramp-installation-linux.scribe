@@ -1,0 +1,72 @@
+resource "option-type-form" "opsramp-installation-linux" {
+  code = "opsramp-installation-linux"
+  name = "OpsRamp Installation - Linux"
+  uuid = "acd09497-a57b-43cd-ba6c-22c7e00527dc"
+  options = [
+    {
+      code = "bfab2a3c-65b8-4721-a2e0-9c8273837d30"
+      name = "bfab2a3c-65b8-4721-a2e0-9c8273837d30"
+      uuid = "322eeed8-d750-4142-97e6-de844dd18f25"
+      config = {
+        addon = ""
+        addonPosition = ""
+        allowReadonly = false
+        retainDefault = false
+      }
+      fieldContext = "config.customOptions"
+      fieldLabel = "Group"
+      fieldName = "groupid"
+      formField = true
+      required = true
+      type = "group"
+    },
+    {
+      code = "c645de9b-77b5-40c8-9268-dab7929b4b26"
+      name = "c645de9b-77b5-40c8-9268-dab7929b4b26"
+      uuid = "c8e0bda7-a49f-43b5-b9c5-41fdfc071b53"
+      config = {
+        addon = ""
+        addonPosition = ""
+        cloudType = ""
+        filterResource = false
+        group = "bfab2a3c-65b8-4721-a2e0-9c8273837d30"
+        groupFieldType = "field"
+        groupId = ""
+        instanceTypeCode = ""
+        instanceTypeFieldCode = ""
+        instanceTypeFieldType = "field"
+        retainDefault = null
+      }
+      displayOrder = 1
+      fieldContext = "config.customOptions"
+      fieldLabel = "Cloud"
+      fieldName = "cloudid"
+      formField = true
+      required = true
+      type = "cloud"
+    },
+    {
+      code = "d8907044-3d7c-4a76-9f11-6676abf013a1"
+      name = "d8907044-3d7c-4a76-9f11-6676abf013a1"
+      uuid = "fbe86dd4-cb77-4dc4-b448-f86fa4783597"
+      config = {
+        addon = ""
+        addonPosition = ""
+        defaultValue = ""
+        multiSelect = false
+        retainDefault = false
+        sortable = false
+      }
+      dependsOnCode = "cloudid"
+      displayOrder = 2
+      fieldContext = "config.customOptions"
+      fieldLabel = "Select VM"
+      fieldName = "instid"
+      formField = true
+      helpBlock = "Select the VM on which you want to install Opsramp Agent"
+      optionList = { name = "Get Linux VM" }
+      required = true
+      type = "select"
+    }
+  ]
+}
