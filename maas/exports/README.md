@@ -131,6 +131,35 @@ Configure the repository using the following values.
 
 Click **Save**.
 
+
+---
+
+## Step 1.1 - Configure the Repository Import Settings
+
+Navigate to:
+
+```
+Provisioning
+    └── Code
+            └── Repositories
+```
+
+Open the newly created repository:
+
+```
+cloudops-service-catalogs
+```
+
+Click **Edit** and update the following settings.
+
+| Field | Value |
+|--------|-------|
+| Import/Export | Manual Import |
+| Path | Leave empty |
+
+Click **Save Changes**.
+
+> **Note:** Setting **Import/Export** to **Manual Import** and leaving the **Path** field empty allows you to browse the complete repository structure and manually import the required `.scribe` resources.
 ---
 
 ## Step 2 - Import the Exported Resources
