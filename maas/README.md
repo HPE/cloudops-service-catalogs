@@ -66,3 +66,9 @@ Choose the approach based on your use case.
 - Environment-specific values (such as URLs or IDs) should be reviewed and updated before importing into another environment.
 
 For detailed instructions, see the README files under the respective directories.
+
+## Copyright
+
+Copyright © 2026 Hewlett Packard Enterprise Development LP.
+
+All rights reserved.

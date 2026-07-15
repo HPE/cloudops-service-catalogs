@@ -343,3 +343,11 @@ After completing the automation tasks and workflows, continue with the following
 - Create the Catalog Items.
 - Update any remaining environment-specific values.
 - Validate the end-to-end deployment by submitting a test catalog request.
+
+---
+
+## Copyright
+
+Copyright © 2026 Hewlett Packard Enterprise Development LP.
+
+All rights reserved.

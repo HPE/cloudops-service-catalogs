@@ -442,3 +442,12 @@ Submit a test request to verify:
 - All sensitive values are retrieved securely using Morpheus Cypher.
 - Review and update any environment-specific placeholders before using these resources in your environment.
 - If importing into a different Morpheus environment, review any environment-specific resource IDs used in Option Lists and update them if required.
+
+
+---
+
+## Copyright
+
+Copyright © 2026 Hewlett Packard Enterprise Development LP.
+
+All rights reserved.
