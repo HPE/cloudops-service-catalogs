@@ -103,7 +103,7 @@ if ($DetectedProxyUrl) {
 # -------------------------------------------------------
 # 5. CONFIG
 # -------------------------------------------------------
-$MSI_URL        = "https://10.42.128.21/public-archives/download/OpsRampAgentBucket/OpsRampAgent.msi"
+$MSI_URL        = "<%=cypher.read('secret/opsramp/windows/agent-download-url')%>"
 $MSI_PATH       = "C:\Windows\Temp\OpsRampAgent.msi"
 $CLIENT_ID      = "<%=cypher.read('secret/client-id')%>"
 $API_KEY        = "<%=cypher.read('secret/access-key')%>"

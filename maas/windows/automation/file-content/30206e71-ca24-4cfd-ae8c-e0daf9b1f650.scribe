@@ -4,10 +4,9 @@ resource "file-content" "30206e71-ca24-4cfd-ae8c-e0daf9b1f650" {
 #!/bin/bash
 set -euo pipefail
 
-MORPHEUS_URL="https://localhost"
+MORPHEUS_URL="<%=cypher.read('secret/morpheus-url')%>"
 API_TOKEN="<%=morpheus.apiAccessToken%>"
 TASK_ID=9
-echo $API_TOKEN
 
 INSTID="<%=customOptions.instid%>"
 
