@@ -7,7 +7,7 @@ resource "option-type-list" "Win-Virtual Images" {
   injectExecutionLeaseAuth = true
   labels = [ "Master J" ]
   realTime = true
-  sourceUrl = "https://10.42.128.21/api/virtual-images?imageType=qcow2"
+  sourceUrl = "https://<MORPHEUS_MANAGER>/api/virtual-images?imageType=qcow2"
   translationScript = <<EOFSCRIBE
 if (data && data.virtualImages) {
   for (var x = 0; x < data.virtualImages.length; x++) {
