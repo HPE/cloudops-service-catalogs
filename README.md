@@ -32,7 +32,7 @@ cloudops-service-catalogs/
     └── README.md
 ```
 
-> **Note:** Note: This repository will continue to evolve as additional `as-a-Service` Reference Architecture (RA) solutions are published. New solution directories and supporting resources will be added while maintaining a consistent repository structure.
+> **Note:** This repository will continue to evolve as additional `as-a-Service` Reference Architecture (RA) solutions are published. New solution directories and supporting resources will be added while maintaining a consistent repository structure.
 
 ---
 
