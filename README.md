@@ -1,8 +1,8 @@
 # CloudOps Service Catalogs
 
-This repository contains sample CloudOps service catalogs, automation workflows, forms, and supporting documentation for **HPE Morpheus VM Essentials**.
+This repository provides reference implementations, sample automation, service catalogs, forms, and workflows for **HPE Morpheus VM Essentials**.
 
-The repository is organized by solution area, with each directory containing the resources and documentation required to deploy that solution.
+Whether you are new to **HPE Morpheus VM Essentials** or looking to accelerate your automation journey, these resources demonstrate recommended implementation patterns that can be imported directly or recreated manually. Each solution includes step-by-step documentation to help you deploy, configure, and customize the resources within your own Morpheus environment.
 
 ---
 
