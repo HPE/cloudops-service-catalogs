@@ -454,7 +454,3 @@ Submit a test request from each catalog item to verify the following:
 Copyright © 2026 Hewlett Packard Enterprise Development LP.
 
 All rights reserved.
-
-## License
-
-The project license will be added once the appropriate license has been approved by the Open Source Review Board (OSRB).

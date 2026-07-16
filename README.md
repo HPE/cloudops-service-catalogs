@@ -75,9 +75,9 @@ Provides solution-specific implementation, deployment, and configuration guidanc
 
 ## Security
 
-All resources in this repository have been sanitized before publication.
+All resources in this repository have been reviewed and sanitized before publication.
 
-The repository does **not** contain:
+The repository does not contain:
 
 - Credentials
 - API Keys
@@ -85,8 +85,6 @@ The repository does **not** contain:
 - Cloud Account Information
 - SSH Keys
 - Environment-specific IP Addresses
-
-Sensitive configuration values are expected to be supplied through Morpheus Cypher or updated using the documented placeholders during deployment.
 
 ---
 
@@ -97,7 +95,3 @@ Copyright © 2026 Hewlett Packard Enterprise Development LP.
 All rights reserved.
 
 ---
-
-## License
-
-The project license will be added once the appropriate license has been approved by the OSRB.
