@@ -73,21 +73,6 @@ Provides solution-specific implementation, deployment, and configuration guidanc
 
 ---
 
-## Security
-
-All resources in this repository have been reviewed and sanitized before publication.
-
-The repository does not contain:
-
-- Credentials
-- API Keys
-- Access Tokens
-- Cloud Account Information
-- SSH Keys
-- Environment-specific IP Addresses
-
----
-
 ## Copyright
 
 Copyright © 2026 Hewlett Packard Enterprise Development LP.
