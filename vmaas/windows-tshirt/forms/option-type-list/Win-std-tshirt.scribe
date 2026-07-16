@@ -1,8 +1,0 @@
-resource "option-type-list" "Win-std-tshirt" {
-  name = "Win-std-tshirt"
-  uuid = "8518e0ba-9fd8-4534-93eb-3f4e534de606"
-  initialDataset = "[ {\"name\": \"SMALL (2 CPU, 4GB Memory)\", \"value\": \"243\"},{\"name\": \"MEDIUM (2 CPU, 8GB Memory)\", \"value\": \"23\"},{\"name\": \"LARGE (2 CPU, 16GB Memory)\", \"value\": \"25\"},{\"name\": \"X-LARGE (4 CPU, 24GB Memory)\", \"value\": \"27\"}]"
-  realTime = true
-  type = "manual"
-  visibility = "public"
-}

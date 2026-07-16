@@ -1,4 +1,0 @@
-resource "task-set-task" "f3150733-d3a4-49e5-999e-5fd1f234b425" {
-  uuid = "f3150733-d3a4-49e5-999e-5fd1f234b425"
-  task = { name = "OpsRamp-Windows-Installation-Post-Provisioning" }
-}
