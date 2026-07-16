@@ -1,20 +1,16 @@
 # CloudOps Service Catalogs
 
-This repository provides reference implementations, sample automation, service catalogs, forms, and workflows for **HPE Morpheus VM Essentials**.
+This repository provides reference implementations, sample automation, workflows, forms, and supporting documentation for **HPE Morpheus Enterprise** Reference Architecture (RA) solutions.
 
-Whether you are new to **HPE Morpheus VM Essentials** or looking to accelerate your automation journey, these resources demonstrate recommended implementation patterns that can be imported directly or recreated manually. Each solution includes step-by-step documentation to help you deploy, configure, and customize the resources within your own Morpheus environment.
+Whether you are getting started with **HPE Morpheus Enterprise** or looking to accelerate your automation journey, these resources demonstrate recommended implementation patterns that can be imported directly or recreated manually. Each solution includes step-by-step documentation to help you deploy, configure, and customize the resources within your own Morpheus environment.
 
 ---
 
 ## Supported Platform
 
-The resources in this repository have been developed and validated on:
+This repository contains reference implementations for **HPE Morpheus Enterprise**.
 
-| Component | Version |
-|----------|---------|
-| HPE Morpheus VM Essentials | **8.1.1** |
-
-> **Note:** All exported `.scribe` resources included in this repository were collected from **HPE Morpheus VM Essentials 8.1.1**. If you are using a newer version of HPE Morpheus VM Essentials, verify that these resources work as expected before deploying them in a production environment.
+Refer to the documentation accompanying each Reference Architecture (RA) solution for any solution-specific software prerequisites or version requirements.
 
 ---
 
@@ -32,7 +28,7 @@ cloudops-service-catalogs/
     └── README.md
 ```
 
-> **Note:** This repository will continue to evolve as additional `as-a-Service` Reference Architecture (RA) solutions are published. New solution directories and supporting resources will be added while maintaining a consistent repository structure.
+> **Note:** This repository will continue to evolve as additional as-a-Service Reference Architecture (RA) solutions are published. New solution directories and supporting resources will be added while maintaining a consistent repository structure.
 
 ---
 
@@ -40,7 +36,7 @@ cloudops-service-catalogs/
 
 ### MaaS (Monitoring as a Service)
 
-Provides automation for deploying and managing the OpsRamp Agent using HPE Morpheus VM Essentials.
+Provides automation for deploying and managing the OpsRamp Agent through HPE Morpheus Enterprise using reusable workflows, forms, and automation tasks.
 
 The `maas` directory contains:
 
@@ -65,11 +61,11 @@ Each solution directory contains:
 
 ### exports/
 
-Contains native Morpheus exported (`.scribe`) resources that can be imported directly into an HPE Morpheus VM Essentials environment.
+Contains native Morpheus exported (`.scribe`) resources that can be imported into an HPE Morpheus Enterprise environment.
 
 ### manual/
 
-Contains reference implementation scripts and documentation for manually creating the automation resources within HPE Morpheus VM Essentials.
+Contains reference implementation scripts and documentation for manually creating the automation resources within HPE Morpheus Enterprise.
 
 ### README.md
 
@@ -104,4 +100,4 @@ All rights reserved.
 
 ## License
 
-The project license will be added once the appropriate license has been approved through the Open Source Review Board (OSRB).
+The project license will be added once the appropriate license has been approved by the OSRB.
