@@ -8,13 +8,13 @@ Whether you are new to **HPE Morpheus VM Essentials** or looking to accelerate y
 
 ## Supported Platform
 
-The resources in this repository have been developed and validated using:
+The resources in this repository have been developed and validated on:
 
 | Component | Version |
 |----------|---------|
 | HPE Morpheus VM Essentials | **8.1.1** |
 
-> **Note:** All exported `.scribe` resources included in this repository were collected from **HPE Morpheus VM Essentials 8.1.1**. While many resources may be compatible with newer releases, compatibility should be validated before use in production environments.
+> **Note:** All exported `.scribe` resources included in this repository were collected from **HPE Morpheus VM Essentials 8.1.1**. If you are using a newer version of HPE Morpheus VM Essentials, verify that these resources work as expected before deploying them in a production environment.
 
 ---
 
@@ -32,7 +32,7 @@ cloudops-service-catalogs/
     └── README.md
 ```
 
-> **Note:** The `vmaas` solution will be published in a future update.
+> **Note:** Note: This repository will continue to evolve as additional `as-a-Service` Reference Architecture (RA) solutions are published. New solution directories and supporting resources will be added while maintaining a consistent repository structure.
 
 ---
 
@@ -46,16 +46,16 @@ The `maas` directory contains:
 
 - Native Morpheus exported resources (`.scribe`)
 - Manual implementation scripts
-- Deployment documentation
+- Deployment documentation (README.md)
 - Forms and workflows
 
-Refer to:
+For implementation and deployment instructions, please refer :
 
 ```
 maas/README.md
 ```
 
-for implementation and deployment instructions.
+
 
 ---
 
