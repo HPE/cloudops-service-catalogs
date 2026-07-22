@@ -128,6 +128,7 @@ Configure:
 | Setting | Value |
 |---------|-------|
 | Name | Master-Linux-Trigger-Catalog-Task |
+| Source | Local |
 | Execute Target | Local |
 
 Open:
@@ -151,6 +152,7 @@ Configure:
 | Setting | Value |
 |---------|-------|
 | Name | Master-Linux-OpsRampAgentInstallation-Catalog-Task |
+| Source | Local |
 | Execute Target | Resource |
 
 Open:
@@ -176,6 +178,7 @@ Configure:
 | Setting | Value |
 |---------|-------|
 | Name | Master-Windows-Trigger-Catalog-Task |
+| Source | Local |
 | Execute Target | Local |
 
 Open:
@@ -199,6 +202,7 @@ Configure:
 | Setting | Value |
 |---------|-------|
 | Name | Master-Windows-OpsRampAgentInstallation-Catalog-Task |
+| Source | Local |
 | Execute Target | Resource |
 
 Open:
