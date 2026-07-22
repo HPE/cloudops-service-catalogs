@@ -1,14 +1,84 @@
 # Manual Configuration
 
-This section describes how to manually create the automation Tasks and Workflows required by the VMaaS Reference Architecture.
+This guide describes how to manually configure the automation resources required by the VMaaS Reference Architecture.
 
 ## Prerequisites
 
-Before creating the automation resources, complete the following prerequisites.
+Before creating the automation Tasks and Workflows, complete the following prerequisites.
 
-1. Upload the OpsRamp Agent installers.
-2. Create the required Morpheus Cypher secrets.
-3. Upload the required Linux and Windows Virtual Images.
+---
+
+# Upload the OpsRamp Agent Installers
+
+Navigate to:
+
+```text
+Tools
+    └── Archives
+```
+
+Upload the following installers.
+
+### Linux
+
+```text
+opsramp-agent_20.0.0-1_amd64.deb
+```
+
+### Windows
+
+```text
+OpsRampAgent.msi
+```
+
+These installers are referenced by the automation Tasks during virtual machine provisioning.
+
+---
+
+# Create the Required Morpheus Cypher Secrets
+
+Navigate to:
+
+```text
+Tools
+    └── Cypher
+```
+
+Create the following Cypher secrets.
+
+| Key | Description |
+|------|-------------|
+| secret/access-key | OpsRamp Access Key |
+| secret/secret-key | OpsRamp Secret Key |
+| secret/url | OpsRamp Gateway URL |
+| secret/Integration-id | OpsRamp Integration ID |
+| secret/client-id | OpsRamp Client ID |
+| secret/opsramp/linux/agent-download-url | Linux Agent Archive Download URL |
+| secret/opsramp/windows/agent-download-url | Windows Agent Archive Download URL |
+
+These secrets are referenced by the Linux and Windows automation scripts during agent installation.
+
+---
+
+# Upload the Required Virtual Images
+
+Navigate to:
+
+```text
+Library
+    └── Virtual Images
+```
+
+Upload the required Linux and Windows Virtual Images.
+
+Assign the following labels to the uploaded images.
+
+| Operating System | Label |
+|------------------|-------|
+| Linux | `linux` |
+| Windows | `MSFT WIN SRV` |
+
+These labels are used by the Catalog Forms to dynamically populate the available Virtual Images during provisioning.
 
 ---
 
