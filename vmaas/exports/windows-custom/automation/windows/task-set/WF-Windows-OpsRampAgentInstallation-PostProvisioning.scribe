@@ -1,0 +1,9 @@
+resource "task-set" "WF-Windows-OpsRampAgentInstallation-PostProvisioning" {
+  name = "WF-Windows-OpsRampAgentInstallation-PostProvisioning"
+  uuid = "e5909e69-a048-45ef-b968-325290926eb1"
+  dateCreated = "2026-06-09T10:18:36.000Z"
+  lastUpdated = "2026-06-09T10:18:36.000Z"
+  platform = "windows"
+  taskSetTasks = [ { uuid = "f3150733-d3a4-49e5-999e-5fd1f234b425" } ]
+  visibility = "public"
+}

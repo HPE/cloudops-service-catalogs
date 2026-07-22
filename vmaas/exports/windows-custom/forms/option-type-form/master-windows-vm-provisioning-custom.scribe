@@ -1,0 +1,272 @@
+resource "option-type-form" "master-windows-vm-provisioning-custom" {
+  code = "master-windows-vm-provisioning-custom"
+  name = "Master-Windows VM Provisioning - Custom"
+  uuid = "d24a4a63-c6e6-47eb-a300-d4f9c3704ee4"
+  field-groups = [
+    {
+      code = "cadc4968-ec54-4011-a343-98926b695a47"
+      name = "Placement"
+      collapsible = false
+      defaultCollapsed = false
+      options = [
+        {
+          code = "bb851e8a-3d32-4698-97ea-c62528407cdc"
+          name = "bb851e8a-3d32-4698-97ea-c62528407cdc"
+          uuid = "1651662a-fe14-4b5e-b727-13f7cc8390d4"
+          config = {
+            addon = ""
+            addonPosition = ""
+            allowReadonly = false
+            retainDefault = false
+          }
+          defaultValue = "2"
+          fieldContext = "config.customOptions"
+          fieldLabel = "Group"
+          fieldName = "infraGroup"
+          formField = true
+          refCode = "bb851e8a-3d32-4698-97ea-c62528407cdc"
+          required = true
+          type = "group"
+        },
+        {
+          code = "86fd9689-3102-4a89-bbe7-3ee5cb3303fc"
+          name = "86fd9689-3102-4a89-bbe7-3ee5cb3303fc"
+          uuid = "9bd93515-ae60-4580-94a0-cbb48da85ec4"
+          config = {
+            addon = ""
+            addonPosition = ""
+            cloudType = "1"
+            filterResource = false
+            group = "bb851e8a-3d32-4698-97ea-c62528407cdc"
+            groupFieldType = "field"
+            groupId = ""
+            instanceTypeCode = ""
+            instanceTypeFieldCode = "2c2f20f8-3103-4495-b496-cfaf91604960"
+            instanceTypeFieldType = "field"
+            retainDefault = false
+          }
+          defaultValue = "2"
+          displayOrder = 1
+          fieldContext = "config.customOptions"
+          fieldLabel = "Target Cloud"
+          fieldName = "cloudid"
+          formField = true
+          placeHolder = "Private Cloud Name"
+          refCode = "86fd9689-3102-4a89-bbe7-3ee5cb3303fc"
+          required = true
+          type = "cloud"
+        },
+        {
+          code = "3b3a2995-d164-45f1-a81b-ee67dee297de"
+          name = "3b3a2995-d164-45f1-a81b-ee67dee297de"
+          uuid = "ad11c4ed-8153-46a9-bb2e-7662dc05227a"
+          config = {
+            addon = ""
+            addonPosition = ""
+            cloudField = "86fd9689-3102-4a89-bbe7-3ee5cb3303fc"
+            cloudFieldType = "field"
+            cloudId = ""
+            groupField = "bb851e8a-3d32-4698-97ea-c62528407cdc"
+            groupFieldType = "field"
+            groupId = ""
+            instanceTypeCode = ""
+            instanceTypeFieldCode = "2c2f20f8-3103-4495-b496-cfaf91604960"
+            instanceTypeFieldType = "field"
+            layoutField = ""
+            layoutFieldType = "field"
+            layoutId = ""
+            planField = ""
+            planFieldType = "field"
+            planId = ""
+            retainDefault = false
+          }
+          displayOrder = 2
+          fieldContext = "config.customOptions"
+          fieldLabel = "Resource Pool"
+          fieldName = "resourcePool"
+          formField = true
+          refCode = "3b3a2995-d164-45f1-a81b-ee67dee297de"
+          required = true
+          type = "resourcePool"
+        }
+      ]
+    },
+    {
+      code = "3f7b19da-5ee6-4788-9b5b-e289f420f864"
+      name = "Sizing"
+      collapsible = false
+      defaultCollapsed = false
+      options = [
+        {
+          code = "029728ad-df8e-44ac-a2a0-6fb34f91a112"
+          name = "029728ad-df8e-44ac-a2a0-6fb34f91a112"
+          uuid = "d1fca510-a7ad-45d3-aac9-3bf26bbebdbc"
+          config = {
+            cloudField = "86fd9689-3102-4a89-bbe7-3ee5cb3303fc"
+            cloudFieldType = "field"
+            cloudId = ""
+            groupField = "bb851e8a-3d32-4698-97ea-c62528407cdc"
+            groupFieldType = "field"
+            groupId = ""
+            instanceTypeCode = ""
+            instanceTypeFieldCode = ""
+            instanceTypeFieldType = "field"
+          }
+          defaultValue = "252"
+          fieldContext = "config.customOptions"
+          fieldLabel = "layout"
+          fieldName = "layoutId"
+          formField = true
+          refCode = "029728ad-df8e-44ac-a2a0-6fb34f91a112"
+          type = "layout"
+        },
+        {
+          code = "e10213ef-d014-49c0-a189-3a7d2c9013a9"
+          name = "e10213ef-d014-49c0-a189-3a7d2c9013a9"
+          uuid = "71d42298-32ba-407f-8459-7b6ae1986074"
+          config = {
+            addon = ""
+            addonPosition = ""
+            cloudField = "86fd9689-3102-4a89-bbe7-3ee5cb3303fc"
+            cloudFieldType = "field"
+            cloudId = ""
+            defaultValue = ""
+            diskField = ""
+            groupField = "bb851e8a-3d32-4698-97ea-c62528407cdc"
+            groupFieldType = "field"
+            groupId = ""
+            layoutField = "029728ad-df8e-44ac-a2a0-6fb34f91a112"
+            layoutFieldType = "field"
+            layoutId = ""
+            poolField = "9fa0aa8b-56c3-47f0-8b20-d063d8ce5537"
+            poolFieldType = "field"
+            poolId = ""
+            retainDefault = false
+            showPricing = false
+          }
+          displayOrder = 1
+          fieldContext = "config.customOptions"
+          fieldLabel = "plan"
+          fieldName = "plan"
+          formField = true
+          helpBlock = "Minimum2 vCPU and  8 GB memory required for optimal performance"
+          refCode = "e10213ef-d014-49c0-a189-3a7d2c9013a9"
+          required = true
+          type = "plan"
+        },
+        {
+          code = "f7fdacdc-99e5-4598-a945-17dcd863528c"
+          name = "f7fdacdc-99e5-4598-a945-17dcd863528c"
+          uuid = "b51b02dc-8640-48d7-b21f-cfbeeb9050d9"
+          config = {
+            addon = ""
+            addonPosition = ""
+            cloudField = "86fd9689-3102-4a89-bbe7-3ee5cb3303fc"
+            cloudFieldType = "field"
+            cloudId = ""
+            defaultValue = ""
+            enableIPModeSelection = true
+            groupField = "bb851e8a-3d32-4698-97ea-c62528407cdc"
+            groupFieldType = "field"
+            groupId = ""
+            layoutField = "029728ad-df8e-44ac-a2a0-6fb34f91a112"
+            layoutFieldType = "field"
+            layoutId = ""
+            poolField = "3b3a2995-d164-45f1-a81b-ee67dee297de"
+            poolFieldType = "field"
+            poolId = ""
+            retainDefault = false
+            showNetworkTypeSelection = false
+          }
+          displayOrder = 2
+          fieldContext = "config.customOptions"
+          fieldLabel = "network"
+          fieldName = "networkid"
+          formField = true
+          refCode = "f7fdacdc-99e5-4598-a945-17dcd863528c"
+          required = true
+          type = "networkManager"
+        },
+        {
+          code = "60b55820-3e6e-4788-86d1-78eacdd767e7"
+          name = "60b55820-3e6e-4788-86d1-78eacdd767e7"
+          uuid = "aecfc801-df26-481c-8aba-efc58e974fce"
+          config = {
+            addon = ""
+            addonPosition = ""
+            defaultValue = ""
+            multiSelect = false
+            retainDefault = false
+            sortable = false
+          }
+          displayOrder = 3
+          fieldContext = "config.customOptions"
+          fieldLabel = "Image"
+          fieldName = "vm_image"
+          formField = true
+          optionList = { name = "Win-Virtual Images" }
+          optionSource = "list"
+          refCode = "60b55820-3e6e-4788-86d1-78eacdd767e7"
+          required = true
+          type = "select"
+        },
+        {
+          code = "f98644ed-e78e-48b8-aae9-ceea444f7114"
+          name = "f98644ed-e78e-48b8-aae9-ceea444f7114"
+          uuid = "fb600988-616b-4dd5-a1ed-65161b96c1ab"
+          config = {
+            cloudField = "86fd9689-3102-4a89-bbe7-3ee5cb3303fc"
+            cloudFieldType = "field"
+            cloudId = ""
+            defaultValue = ""
+            enableDatastoreSelection = true
+            enableDiskTypeSelection = false
+            enableStorageTypeSelection = false
+            groupField = "bb851e8a-3d32-4698-97ea-c62528407cdc"
+            groupFieldType = "field"
+            groupId = ""
+            imageField = ""
+            imageId = ""
+            layoutField = "029728ad-df8e-44ac-a2a0-6fb34f91a112"
+            layoutFieldType = "field"
+            layoutId = ""
+            planField = "e10213ef-d014-49c0-a189-3a7d2c9013a9"
+            planFieldType = "field"
+            planId = ""
+            poolField = "3b3a2995-d164-45f1-a81b-ee67dee297de"
+            poolFieldType = "field"
+            poolId = ""
+            virtualImageFieldType = "field"
+          }
+          displayOrder = 4
+          fieldContext = "config.customOptions"
+          fieldLabel = "DISK"
+          fieldName = "disk"
+          formField = true
+          helpBlock = "Enter disk size between 150 and 300 GB (numbers only)"
+          refCode = "f98644ed-e78e-48b8-aae9-ceea444f7114"
+          required = true
+          type = "diskManager"
+        },
+        {
+          code = "2c2f20f8-3103-4495-b496-cfaf91604960"
+          name = "2c2f20f8-3103-4495-b496-cfaf91604960"
+          uuid = "2ab23104-7881-4610-bd8a-9ed307db0877"
+          config = {
+            addon = ""
+            addonPosition = ""
+            retainDefault = false
+          }
+          displayOrder = 5
+          fieldContext = "config.customOptions"
+          fieldLabel = "VM Name"
+          fieldName = "vmname"
+          formField = true
+          helpBlock = "Provide a valid VM name"
+          refCode = "2c2f20f8-3103-4495-b496-cfaf91604960"
+          required = true
+        }
+      ]
+    }
+  ]
+}
