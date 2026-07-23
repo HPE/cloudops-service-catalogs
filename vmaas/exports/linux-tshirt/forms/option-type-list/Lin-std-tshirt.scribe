@@ -1,8 +1,0 @@
-resource "option-type-list" "Lin-std-tshirt" {
-  name = "Lin-std-tshirt"
-  uuid = "ecf5918f-69ef-4697-a9d1-a8f5caaf3b01"
-  initialDataset = "[ {\"name\": \"SMALL (2 CPU, 4GB Memory)\", \"value\": \"243\"},{\"name\": \"MEDIUM (2 CPU, 8GB Memory)\", \"value\": \"23\"},{\"name\": \"LARGE (2 CPU, 16GB Memory)\", \"value\": \"25\"},{\"name\": \"X-LARGE (4 CPU, 24GB Memory)\", \"value\": \"27\"}]"
-  realTime = true
-  type = "manual"
-  visibility = "public"
-}
