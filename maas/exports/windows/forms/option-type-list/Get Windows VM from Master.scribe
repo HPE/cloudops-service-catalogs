@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Copyright Hewlett Packard Enterprise Development LP
+
 resource "option-type-list" "Get Windows VM from Master" {
   name = "Get Windows VM from Master"
   uuid = "d0e81b36-4f7e-4bab-99e1-b20278c72044"

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Copyright Hewlett Packard Enterprise Development LP
+
 resource "option-type-list" "Win-Virtual Images" {
   name = "Win-Virtual Images"
   uuid = "37104008-04cc-4ddd-8c60-d61d2fe3f5cd"

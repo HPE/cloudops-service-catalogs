@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Copyright Hewlett Packard Enterprise Development LP
+
 resource "option-type-form" "linux-vm-provision-t-shirt" {
   code = "linux-vm-provision-t-shirt"
   name = "Linux-VM-Provision-t-shirt"

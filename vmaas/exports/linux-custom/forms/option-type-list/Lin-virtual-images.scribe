@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Copyright Hewlett Packard Enterprise Development LP
+
 resource "option-type-list" "Lin-virtual-images" {
   name = "Lin-virtual-images"
   uuid = "064ab253-03e8-47d6-ac09-004ca3f9ecfe"

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Copyright Hewlett Packard Enterprise Development LP
+
 resource "task" "Master-Windows-Trigger-Catalog-Task" {
   name = "Master-Windows-Trigger-Catalog-Task"
   uuid = "583db0fb-39f3-4239-bf7e-b57ec3467288"

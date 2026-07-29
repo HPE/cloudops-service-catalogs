@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Copyright Hewlett Packard Enterprise Development LP
+
 resource "file-content" "30206e71-ca24-4cfd-ae8c-e0daf9b1f650" {
   uuid = "30206e71-ca24-4cfd-ae8c-e0daf9b1f650"
   content = <<EOFSCRIBE

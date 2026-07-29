@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Copyright Hewlett Packard Enterprise Development LP
+
 resource "option-type-list" "Lin-std-tshirt" {
   name = "Lin-std-tshirt"
   uuid = "ecf5918f-69ef-4697-a9d1-a8f5caaf3b01"

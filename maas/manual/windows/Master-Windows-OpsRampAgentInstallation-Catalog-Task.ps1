@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Copyright Hewlett Packard Enterprise Development LP
+
 $ErrorActionPreference = "Stop"
 Write-Host "===== OPSRAMP AGENT DEPLOYMENT STARTED ====="
 

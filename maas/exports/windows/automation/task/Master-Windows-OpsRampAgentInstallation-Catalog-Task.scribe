@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Copyright Hewlett Packard Enterprise Development LP
+
 resource "task" "Master-Windows-OpsRampAgentInstallation-Catalog-Task" {
   name = "Master-Windows-OpsRampAgentInstallation-Catalog-Task"
   uuid = "865f5660-01a7-47e2-bc3b-ceee3309c142"

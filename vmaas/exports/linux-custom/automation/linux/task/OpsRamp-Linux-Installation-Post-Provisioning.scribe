@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Copyright Hewlett Packard Enterprise Development LP
+
 resource "task" "OpsRamp-Linux-Installation-Post-Provisioning" {
   name = "OpsRamp-Linux-Installation-Post-Provisioning"
   uuid = "a803573d-4c69-46d4-b328-72c47bd475ba"

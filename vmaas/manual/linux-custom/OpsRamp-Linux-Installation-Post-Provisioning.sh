@@ -1,5 +1,5 @@
 #!/bin/bash
-
+# SPDX-FileCopyrightText: Copyright Hewlett Packard Enterprise Development LP
 set -euo pipefail
 
 echo "========== OpsRamp Agent Installation Started =========="

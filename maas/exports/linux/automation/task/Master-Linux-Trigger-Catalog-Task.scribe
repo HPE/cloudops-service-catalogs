@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Copyright Hewlett Packard Enterprise Development LP
+
 resource "task" "Master-Linux-Trigger-Catalog-Task" {
   name = "Master-Linux-Trigger-Catalog-Task"
   uuid = "09d04592-9596-4a22-ab86-e630295784ff"

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Copyright Hewlett Packard Enterprise Development LP
+
 resource "option-type-form" "master-windows-vm-provisioning-custom" {
   code = "master-windows-vm-provisioning-custom"
   name = "Master-Windows VM Provisioning - Custom"
