@@ -1,0 +1,31 @@
+resource "option-type-list" "Win-Virtual Images" {
+  name = "Win-Virtual Images"
+  uuid = "37104008-04cc-4ddd-8c60-d61d2fe3f5cd"
+  config = "{\"sourceHeaders\":[]}"
+  description = "Get Windows Images that start with Win"
+  ignoreSSLErrors = true
+  injectExecutionLeaseAuth = true
+  labels = [ "Master J" ]
+  realTime = true
+  sourceUrl = "https://<MORPHEUS_MANAGER>/api/virtual-images?imageType=qcow2"
+  translationScript = <<EOFSCRIBE
+if (data && data.virtualImages) {
+  for (var x = 0; x < data.virtualImages.length; x++) {
+    var img = data.virtualImages[x];
+
+    if (
+      img.imageType &&
+      img.imageType.toLowerCase() === "qcow2" &&
+      img.name &&
+      img.name.toLowerCase().startsWith("msft")
+    ) {
+      results.push({
+        name: img.name,
+        value: img.id
+      });
+    }
+  }
+}
+EOFSCRIBE
+  visibility = "public"
+}
