@@ -16,7 +16,7 @@ Refer to the documentation accompanying each Reference Architecture (RA) solutio
 
 ## Repository Structure
 
-```
+```text
 cloudops-service-catalogs/
 ├── maas/
 │   ├── exports/
@@ -42,16 +42,33 @@ The `maas` directory contains:
 
 - Native Morpheus exported resources (`.scribe`)
 - Manual implementation scripts
-- Deployment documentation (README.md)
-- Forms and workflows
+- Deployment documentation (`README.md`)
+- Forms and Workflows
 
-For implementation and deployment instructions, please refer :
+For implementation and deployment instructions, refer to:
 
-```
+```text
 maas/README.md
 ```
 
+---
 
+### VMaaS (Virtual Machine as a Service)
+
+Provides reference implementations for provisioning Linux and Windows virtual machines through HPE Morpheus Enterprise using reusable Catalog Items, Forms, Workflows, Tasks, Option Lists, and supporting automation.
+
+The `vmaas` directory contains:
+
+- Native Morpheus exported resources (`.scribe`)
+- Manual implementation scripts
+- Deployment documentation (`README.md`)
+- Catalog Items, Forms, Workflows, Tasks, and Option Lists
+
+For implementation and deployment instructions, refer to:
+
+```text
+vmaas/README.md
+```
 
 ---
 
@@ -61,15 +78,15 @@ Each solution directory contains:
 
 ### exports/
 
-Contains native Morpheus exported (`.scribe`) resources that can be imported into an HPE Morpheus Enterprise environment.
+Contains native Morpheus exported (`.scribe`) resources that can be imported directly into an HPE Morpheus Enterprise environment.
 
 ### manual/
 
-Contains reference implementation scripts and documentation for manually creating the automation resources within HPE Morpheus Enterprise.
+Contains reference implementation scripts and documentation for manually recreating the automation resources within HPE Morpheus Enterprise.
 
 ### README.md
 
-Provides solution-specific implementation, deployment, and configuration guidance.
+Provides solution-specific implementation, deployment, configuration, and validation guidance.
 
 ---
 
@@ -78,5 +95,3 @@ Provides solution-specific implementation, deployment, and configuration guidanc
 Copyright © 2026 Hewlett Packard Enterprise Development LP.
 
 All rights reserved.
-
----

@@ -1,4 +1,5 @@
 #!/bin/bash
+# SPDX-FileCopyrightText: Copyright Hewlett Packard Enterprise Development LP
 set -euo pipefail
 
 MORPHEUS_URL="<%=cypher.read('secret/morpheus-url')%>"

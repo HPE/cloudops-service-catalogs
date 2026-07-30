@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Copyright Hewlett Packard Enterprise Development LP
+
 resource "option-type-form" "opsramp-installation-linux" {
   code = "opsramp-installation-linux"
   name = "OpsRamp Installation - Linux"

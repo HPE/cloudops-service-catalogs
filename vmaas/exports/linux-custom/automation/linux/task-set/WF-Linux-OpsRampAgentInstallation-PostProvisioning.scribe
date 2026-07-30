@@ -1,0 +1,11 @@
+// SPDX-FileCopyrightText: Copyright Hewlett Packard Enterprise Development LP
+
+resource "task-set" "WF-Linux-OpsRampAgentInstallation-PostProvisioning" {
+  name = "WF-Linux-OpsRampAgentInstallation-PostProvisioning"
+  uuid = "19af016a-3dbd-447c-8999-7db755289193"
+  dateCreated = "2026-06-09T10:16:00.000Z"
+  lastUpdated = "2026-06-09T10:16:00.000Z"
+  platform = "linux"
+  taskSetTasks = [ { uuid = "2fabdf1b-05a7-4db2-a9c2-65ae966e97d8" } ]
+  visibility = "public"
+}

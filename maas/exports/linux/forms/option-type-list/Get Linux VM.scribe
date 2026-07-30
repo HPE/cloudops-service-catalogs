@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Copyright Hewlett Packard Enterprise Development LP
+
 resource "option-type-list" "Get Linux VM" {
   name = "Get Linux VM"
   uuid = "1c5ccebb-06e4-4420-8dcd-01fd6c9848ce"

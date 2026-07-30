@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Copyright Hewlett Packard Enterprise Development LP
+
 resource "task-set" "Master-Linux-OpsRampAgentInstallation-Wf" {
   name = "Master-Linux-OpsRampAgentInstallation-Wf"
   uuid = "cbae923e-d1c2-4df8-af7a-06e2c308fc64"
