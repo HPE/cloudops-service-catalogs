@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Copyright Hewlett Packard Enterprise Development LP
+
 resource "option-type-list" "Get Ubuntu VM" {
   name = "Get Ubuntu VM"
   uuid = "1c5ccebb-06e4-4420-8dcd-01fd6c9848ce"
@@ -7,7 +9,7 @@ resource "option-type-list" "Get Ubuntu VM" {
   ignoreSSLErrors = true
   injectExecutionLeaseAuth = true
   realTime = true
-  sourceUrl = "https://10.42.128.21/api/instances?status=running"
+  sourceUrl = "https://<MORPHEUS_MANAGER>/api/instances?status=running"
   translationScript = <<EOFSCRIBE
 results = [];
 

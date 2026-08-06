@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Copyright Hewlett Packard Enterprise Development LP
+
 resource "option-type-list" "Get Windows VM" {
   name = "Get Windows VM"
   uuid = "d0e81b36-4f7e-4bab-99e1-b20278c72044"
@@ -7,7 +9,7 @@ resource "option-type-list" "Get Windows VM" {
   ignoreSSLErrors = true
   injectExecutionLeaseAuth = true
   realTime = true
-  sourceUrl = "https://10.42.128.21/api/instances?status=running"
+  sourceUrl = "https://<MORPHEUS_MANAGER>/api/instances?status=running"
   translationScript = <<EOFSCRIBE
 results = [];
 

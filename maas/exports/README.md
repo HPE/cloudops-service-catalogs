@@ -49,7 +49,7 @@ For the best experience, import and configure the resources in the following ord
 5. Import the exported resources.
 6. Verify the imported automation tasks, workflows, forms, and option lists.
 7. Update the imported task references.
-8. Update the option list placeholders.
+8. Update the imported Option Lists.
 9. Create the Catalog Items.
 10. Validate the deployment.
 
@@ -253,7 +253,9 @@ Navigate to:
 
 ```
 Library
-    └── Forms
+    └── Options
+            ├── Forms
+            └── Option Lists
 ```
 
 Verify that the following resources have been imported successfully:
@@ -335,38 +337,32 @@ Save the task before creating the catalog items.
 
 # Update the Option Lists
 
-The exported Option Lists contain a placeholder Morpheus appliance URL.
+The exported Option Lists contain environment-specific values that must be updated after import.
 
 Navigate to:
 
-```
 Library
-    └── Forms
-```
+    └── Options
+            └── Option Lists
 
-Update the following Option Lists.
+Update the following Option Lists:
 
-Linux
+- **Get Ubuntu VM**
+- **Get Windows VM**
 
-```
-Get Linux VM
-```
+Review the imported Option Lists and update the following values to match your environment:
 
-Windows
+- Morpheus appliance URL
+- `ubuntuImageIds` array
+- `windowsImageIds` array
 
-```
-Get Windows VM from Master
-```
-
-Replace the placeholder Morpheus appliance URL with the URL of your HPE Morpheus Enterprise environment.
+**Important:** Update the `ubuntuImageIds` and `windowsImageIds` arrays in the Translation Script with the Virtual Image IDs available in your Morpheus environment. Multiple image IDs can be specified if multiple Ubuntu or Windows base images are used.
 
 For example:
 
-```
 https://morpheus.company.com
-```
 
-Save the Option Lists after updating the URL.
+Save the Option Lists.
 
 ---
 
@@ -383,7 +379,8 @@ Library
 Click **Add** and select **Workflow**.
 
 Create the following Workflow Catalog Items to expose the MaaS automation through the Morpheus Service Catalog.
-## Linux Catalog
+
+## Ubuntu Catalog
 
 Create a Catalog Item with the following configuration.
 
@@ -392,7 +389,7 @@ Create a Catalog Item with the following configuration.
 | Name | MaaS - OpsRamp Agent Deployment (Ubuntu) |
 | Type | Workflow |
 | Workflow | Master-Linux-OpsRampAgentInstallation-Wf |
-| Form | OpsRamp Installation - Linux |
+| Form | OpsRamp Installation - Ubuntu |
 | Context | None |
 
 Click **Save**.
