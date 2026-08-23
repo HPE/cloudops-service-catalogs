@@ -1,4 +1,0 @@
-resource "task-set-task" "19f9f77d-38b6-439c-a3a2-540846423d41" {
-  uuid = "19f9f77d-38b6-439c-a3a2-540846423d41"
-  task = { name = "Task-0001 CV Backup" }
-}
