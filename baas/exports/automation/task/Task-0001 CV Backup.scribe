@@ -1,0 +1,16 @@
+resource "task" "Task-0001 CV Backup" {
+  name = "Task-0001 CV Backup"
+  uuid = "d686e92c-6d43-4f10-8edd-74d76230fc7c"
+  dateCreated = "2026-07-29T09:19:28.000Z"
+  executeTarget = "local"
+  lastUpdated = "2026-08-23T11:54:14.000Z"
+  options = [
+    { optionType = { code = "shell.sudo" }, value = "on" },
+    {
+      content = { uuid = "66fb8f83-cbf7-460d-8809-212793acc2b2" }
+      optionType = { code = "script" }
+    }
+  ]
+  taskType = { code = "script" }
+  visibility = "public"
+}
