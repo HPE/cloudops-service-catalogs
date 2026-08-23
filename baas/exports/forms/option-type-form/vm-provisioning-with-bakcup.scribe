@@ -1,0 +1,275 @@
+resource "option-type-form" "vm-provisioning-with-bakcup" {
+  code = "vm-provisioning-with-bakcup"
+  name = "VM Provisioning with Backup"
+  uuid = "8162395a-500f-4a5b-a802-28d1af1841bb"
+  field-groups = [
+    {
+      code = "0200f896-eb58-4083-b0cf-a8aa0fab8ca1"
+      name = "Template and Sizing"
+      collapsible = false
+      defaultCollapsed = false
+      options = [
+        {
+          code = "46003fa8-8335-4df6-b47e-7217f98dc0f5"
+          name = "46003fa8-8335-4df6-b47e-7217f98dc0f5"
+          uuid = "b0538072-d9ae-4bc2-97a9-22964f8217da"
+          config = {
+            cloudField = "6bde62b0-094e-4585-8107-1d9b1d7201d5"
+            cloudFieldType = "field"
+            cloudId = ""
+            defaultValue = ""
+            diskField = ""
+            enableIPModeSelection = false
+            groupField = "d1f44fad-b93a-4d9d-b864-5dc9fad21a45"
+            groupFieldType = "field"
+            groupId = ""
+            layoutField = "916858f8-08a8-4e70-8689-ebd6bd9bcde4"
+            layoutFieldType = "field"
+            layoutId = ""
+            poolField = "5fa0a7bb-7e51-436e-9cf6-07f05d7ca935"
+            poolFieldType = "field"
+            poolId = ""
+            showNetworkTypeSelection = false
+            showPricing = false
+          }
+          fieldContext = "config.customOptions"
+          fieldLabel = "Plan"
+          fieldName = "planId"
+          formField = true
+          helpBlock = "Select the plan"
+          refCode = "46003fa8-8335-4df6-b47e-7217f98dc0f5"
+          type = "plan"
+        },
+        {
+          code = "1fccc473-7c46-45b9-b174-be78270347f1"
+          name = "1fccc473-7c46-45b9-b174-be78270347f1"
+          uuid = "314574f4-f8cc-413d-aafe-abd41e94143d"
+          config = {
+            cloudField = "6bde62b0-094e-4585-8107-1d9b1d7201d5"
+            cloudFieldType = "field"
+            cloudId = ""
+            defaultValue = ""
+            enableDatastoreSelection = true
+            enableDiskTypeSelection = true
+            enableStorageTypeSelection = true
+            groupField = "d1f44fad-b93a-4d9d-b864-5dc9fad21a45"
+            groupFieldType = "field"
+            groupId = ""
+            imageField = "d7b338e4-3150-4e96-ad05-a7fc5e958440"
+            imageId = ""
+            layoutField = "916858f8-08a8-4e70-8689-ebd6bd9bcde4"
+            layoutFieldType = "field"
+            layoutId = ""
+            planField = "46003fa8-8335-4df6-b47e-7217f98dc0f5"
+            planFieldType = "field"
+            planId = ""
+            poolField = "5fa0a7bb-7e51-436e-9cf6-07f05d7ca935"
+            poolFieldType = "field"
+            poolId = ""
+            virtualImageFieldType = "field"
+          }
+          displayOrder = 1
+          fieldContext = "config.customOptions"
+          fieldLabel = "Disk Size"
+          fieldName = "disk"
+          formField = true
+          helpBlock = "Enter the drive size"
+          refCode = "1fccc473-7c46-45b9-b174-be78270347f1"
+          required = true
+          type = "diskManager"
+        },
+        {
+          code = "d7b338e4-3150-4e96-ad05-a7fc5e958440"
+          name = "d7b338e4-3150-4e96-ad05-a7fc5e958440"
+          uuid = "58b87e7f-6264-4613-a712-ec2f47c297fc"
+          config = {
+            cloudField = "6bde62b0-094e-4585-8107-1d9b1d7201d5"
+            cloudFieldType = "cloud"
+            cloudId = ""
+          }
+          displayOrder = 2
+          fieldContext = "config.customOptions"
+          fieldLabel = "Select Image"
+          fieldName = "imageId"
+          formField = true
+          helpBlock = "Select the template"
+          refCode = "d7b338e4-3150-4e96-ad05-a7fc5e958440"
+          required = true
+          type = "virtual-image"
+        }
+      ]
+    },
+    {
+      code = "bbf858f7-53b2-47fd-97a1-c668298d7f55"
+      name = "Commvault Backup"
+      defaultCollapsed = false
+      options = [
+        {
+          code = "1910e8d9-cf74-49c9-b862-e18fbea8fa5c"
+          name = "1910e8d9-cf74-49c9-b862-e18fbea8fa5c"
+          uuid = "bee5b7cd-0339-45b2-8471-5af54df1c93c"
+          config = {
+            addon = ""
+            addonPosition = ""
+            defaultValue = ""
+            multiSelect = false
+            retainDefault = false
+            sortable = false
+          }
+          fieldContext = "config.customOptions"
+          fieldLabel = "Backup Policy"
+          fieldName = "backupPolicy"
+          formField = true
+          optionList = { name = "Commvault Backup Policy" }
+          required = true
+          type = "select"
+        }
+      ]
+    }
+  ]
+  options = [
+    {
+      code = "d1f44fad-b93a-4d9d-b864-5dc9fad21a45"
+      name = "d1f44fad-b93a-4d9d-b864-5dc9fad21a45"
+      uuid = "65b6848b-92e1-4f25-81fa-d8dfdf773c63"
+      config = {
+        addon = ""
+        addonPosition = ""
+        allowReadonly = false
+        retainDefault = null
+      }
+      fieldContext = "config.customOptions"
+      fieldLabel = "Group"
+      fieldName = "grpId"
+      formField = true
+      helpBlock = "Select the appropriate group from the list"
+      refCode = "d1f44fad-b93a-4d9d-b864-5dc9fad21a45"
+      required = true
+      type = "group"
+    },
+    {
+      code = "6bde62b0-094e-4585-8107-1d9b1d7201d5"
+      name = "6bde62b0-094e-4585-8107-1d9b1d7201d5"
+      uuid = "7939f3de-d7f7-4ac6-88be-bc5284a0caa3"
+      config = {
+        addon = ""
+        addonPosition = ""
+        cloudType = ""
+        filterResource = false
+        group = "d1f44fad-b93a-4d9d-b864-5dc9fad21a45"
+        groupFieldType = "field"
+        groupId = ""
+        instanceTypeCode = ""
+        instanceTypeFieldCode = ""
+        instanceTypeFieldType = "field"
+        retainDefault = null
+      }
+      displayOrder = 1
+      fieldContext = "config.customOptions"
+      fieldLabel = "Target Cloud"
+      fieldName = "cloud"
+      formField = true
+      helpBlock = "Select the respective Cloud"
+      refCode = "6bde62b0-094e-4585-8107-1d9b1d7201d5"
+      required = true
+      type = "cloud"
+    },
+    {
+      code = "916858f8-08a8-4e70-8689-ebd6bd9bcde4"
+      name = "916858f8-08a8-4e70-8689-ebd6bd9bcde4"
+      uuid = "cda768ec-8133-4f67-8e44-efa7f12a4fd8"
+      config = {
+        cloudField = "6bde62b0-094e-4585-8107-1d9b1d7201d5"
+        cloudFieldType = "field"
+        cloudId = ""
+        groupField = "d1f44fad-b93a-4d9d-b864-5dc9fad21a45"
+        groupFieldType = "field"
+        groupId = ""
+        instanceTypeCode = ""
+        instanceTypeFieldCode = ""
+        instanceTypeFieldType = "field"
+      }
+      displayOrder = 2
+      fieldContext = "config.customOptions"
+      fieldLabel = "Layout"
+      fieldName = "layoutId"
+      formField = true
+      helpBlock = "Select the Layout"
+      refCode = "916858f8-08a8-4e70-8689-ebd6bd9bcde4"
+      required = true
+      type = "layout"
+    },
+    {
+      code = "5fa0a7bb-7e51-436e-9cf6-07f05d7ca935"
+      name = "5fa0a7bb-7e51-436e-9cf6-07f05d7ca935"
+      uuid = "1f36fb4f-3b6a-4b85-becc-3e225a134b09"
+      config = {
+        cloudField = "6bde62b0-094e-4585-8107-1d9b1d7201d5"
+        cloudFieldType = "field"
+        cloudId = ""
+        groupField = "d1f44fad-b93a-4d9d-b864-5dc9fad21a45"
+        groupFieldType = "field"
+        groupId = ""
+        layoutField = "916858f8-08a8-4e70-8689-ebd6bd9bcde4"
+        layoutFieldType = "field"
+        layoutId = ""
+        planField = ""
+        planFieldType = "field"
+        planId = ""
+      }
+      displayOrder = 3
+      fieldContext = "config.customOptions"
+      fieldLabel = "resource pool"
+      fieldName = "resourcePool"
+      formField = true
+      helpBlock = "Select the Resource Pool"
+      refCode = "5fa0a7bb-7e51-436e-9cf6-07f05d7ca935"
+      required = true
+      type = "resourcePool"
+    },
+    {
+      code = "dd2769ca-7a15-4d01-ac3b-c593d90f222f"
+      name = "dd2769ca-7a15-4d01-ac3b-c593d90f222f"
+      uuid = "d4854fab-278d-4b19-92ae-b28e00c2ed9b"
+      displayOrder = 4
+      fieldContext = "config.customOptions"
+      fieldLabel = "VM Name"
+      fieldName = "vmName"
+      formField = true
+      helpBlock = "Enter the name of the VM"
+      refCode = "dd2769ca-7a15-4d01-ac3b-c593d90f222f"
+      required = true
+    },
+    {
+      code = "b66d7338-ecd3-4199-8885-926cc121abac"
+      name = "b66d7338-ecd3-4199-8885-926cc121abac"
+      uuid = "176c05b6-6cfa-4641-9fb9-37e0a325fdf6"
+      config = {
+        cloudField = "6bde62b0-094e-4585-8107-1d9b1d7201d5"
+        cloudFieldType = "field"
+        cloudId = ""
+        defaultValue = ""
+        enableIPModeSelection = true
+        groupField = "d1f44fad-b93a-4d9d-b864-5dc9fad21a45"
+        groupFieldType = "field"
+        groupId = ""
+        layoutField = "916858f8-08a8-4e70-8689-ebd6bd9bcde4"
+        layoutFieldType = "field"
+        layoutId = ""
+        poolField = "5fa0a7bb-7e51-436e-9cf6-07f05d7ca935"
+        poolFieldType = "field"
+        poolId = ""
+        showNetworkTypeSelection = true
+      }
+      displayOrder = 5
+      fieldContext = "config.customOptions"
+      fieldLabel = "Select Network"
+      fieldName = "networkId"
+      formField = true
+      helpBlock = "Select the Network"
+      refCode = "b66d7338-ecd3-4199-8885-926cc121abac"
+      required = true
+      type = "networkManager"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+resource "option-type-list" "Commvault Backup Policy" {
+  name = "Commvault Backup Policy"
+  uuid = "5e9f3e07-093e-449f-9da1-7297c90fa288"
+  description = "Lists the available Commvault backup policies that can be assigned during VM provisioning."
+  initialDataset = <<EOFSCRIBE
+[
+  {
+    "name": "Daily",
+    "value": "Daily"
+  },
+  {
+    "name": "Weekly",
+    "value": "Weekly"
+  },
+  {
+    "name": "Monthly",
+    "value": "Monthly"
+  }
+]
+EOFSCRIBE
+  labels = [ "backup", "commvault", "policy" ]
+  type = "manual"
+  visibility = "public"
+}
