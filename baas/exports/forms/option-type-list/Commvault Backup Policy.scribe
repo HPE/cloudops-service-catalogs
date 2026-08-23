@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Copyright Hewlett Packard Enterprise Development LP
+
 resource "option-type-list" "Commvault Backup Policy" {
   name = "Commvault Backup Policy"
   uuid = "5e9f3e07-093e-449f-9da1-7297c90fa288"

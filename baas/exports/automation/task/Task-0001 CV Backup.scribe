@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Copyright Hewlett Packard Enterprise Development LP
+
 resource "task" "Task-0001 CV Backup" {
   name = "Task-0001 CV Backup"
   uuid = "d686e92c-6d43-4f10-8edd-74d76230fc7c"
