@@ -24,7 +24,8 @@ Before importing the BaaS resources, complete the following prerequisites:
 4. Import the BaaS exported resources
 5. Verify the imported automation and forms
 6. Update any environment-specific values
-7. Validate the BaaS workflow
+7. Create the BaaS Catalog Item
+8. Validate the BaaS workflow
 
 ## Configure the Required Morpheus Cypher Secrets
 
@@ -204,6 +205,8 @@ After importing the resources, review the BaaS configuration for environment-spe
 
 The BaaS automation is designed to retrieve the following values dynamically:
 
+- Morpheus appliance URL
+- Morpheus API authorization
 - Commvault host
 - Commvault CommCell
 - Commvault username
@@ -212,42 +215,42 @@ The BaaS automation is designed to retrieve the following values dynamically:
 
 These values should be supplied through Morpheus variables or Cypher secrets rather than hardcoded in the repository.
 
-> **Important:** Do not replace the Commvault Cypher references with hardcoded credentials, passwords, API tokens, or private IP addresses.
+> **Important:** Do not replace the Morpheus or Commvault Cypher references with hardcoded credentials, passwords, API tokens, or private IP addresses.
 
 ## Create the BaaS Catalog Item
- 
+
 After validating the BaaS configuration, create a Catalog Item for the BaaS VM Provisioning workflow.
- 
+
 ### Step 1 - Navigate to the Catalog Items
- 
+
 Navigate to:
 ```
 Library
 └── Blueprints
     └── Catalog Items
 ```
- 
+
 Click **Add** and select **Instance**.
- 
+
 ### Step 2 - Configure Catalog Item Details
- 
+
 Configure the following:
- 
+
 | Field | Value |
 |---|---|
 | Name | `BaaS - VM Provisioning with Commvault Backup` |
 | Enabled | ✓ Checked |
 | Featured | ✓ Checked |
 | Visibility | Public |
- 
+
 Click **Configure**.
- 
+
 ### Step 3 - Configure Instance Settings
- 
+
 In the Configure section, select all random values for the instance configuration.
- 
+
 The base instance configuration should include the instance and user group settings:
- 
+
 ```json
 {
   "instance": {
@@ -257,17 +260,17 @@ The base instance configuration should include the instance and user group setti
   }
 }
 ```
- 
+
 ### Step 4 - Select and Configure Form
- 
+
 Select the form: **VM Provisioning with Backup Form**
- 
+
 #### Add Backup Policy Variable
- 
+
 From the form variables on the right side, drag and drop the **Backup Policy** variable into the Configure section at the **tags** field.
- 
+
 The instance configuration should now look like:
- 
+
 ```json
 {
   "instance": {
@@ -278,13 +281,13 @@ The instance configuration should now look like:
   }
 }
 ```
- 
+
 #### Add VM Name Variable
- 
+
 Drag and drop the **VM Name** variable to the **name** and **hostname** sections.
- 
+
 The configuration should now look like:
- 
+
 ```json
 {
   "name": "<%=customOptions.vmName%>",
@@ -299,13 +302,13 @@ The configuration should now look like:
   "hostName": "<%=customOptions.vmName%>"
 }
 ```
- 
+
 ### Step 5 - Configure Image Settings
- 
+
 Select the **Image** section and drag and drop the **Image ID** variable to the **Image Name** field.
- 
+
 The image configuration should look like:
- 
+
 ```json
 {
   "copies": 1,
@@ -314,23 +317,23 @@ The image configuration should look like:
   "hasImage": true
 }
 ```
- 
+
 ### Step 6 - Save and Validate
- 
+
 Click **Save**.
- 
+
 Verify the catalog item was created successfully by navigating to:
- 
+
 ```
 Provisioning
 └── Catalog
 ```
- 
+
 Locate and verify the catalog by the name **BaaS - VM Provisioning with Commvault Backup**.
- 
+
 ## Validate the BaaS Configuration
 
-After importing and configuring the resources, validate the BaaS workflow.
+After creating the Catalog Item, validate the BaaS workflow and configuration.
 
 Verify that:
 
@@ -345,28 +348,13 @@ Verify that:
 **Perform an end-to-end test using a non-production virtual machine before using the BaaS workflow in production.**
 
 ## Notes
- 
+
 - All exported resources should be sanitized before publishing
 - No Commvault passwords or API tokens should be stored in this repository
 - Environment-specific values should be retrieved through Morpheus variables or Cypher
 - Review all resource IDs and environment-specific configuration after importing into a new Morpheus environment
 - The repository branch used for this BaaS Reference Architecture is `feature/baas-reference-architecture`
 - Ensure all form variables are properly mapped in the Catalog Item configuration
-
-## Copyright
- 
-Copyright © 2026 Hewlett Packard Enterprise Development LP.
- 
-All rights reserved.
-
-
-## Notes
-
-- All exported resources should be sanitized before publishing
-- No Commvault passwords or API tokens should be stored in this repository
-- Environment-specific values should be retrieved through Morpheus variables or Cypher
-- Review all resource IDs and environment-specific configuration after importing into a new Morpheus environment
-- The repository branch used for this BaaS Reference Architecture is `feature/baas-reference-architecture`
 
 ## Copyright
 
