@@ -70,6 +70,22 @@ For implementation and deployment instructions, refer to:
 vmaas/README.md
 ```
 
+### BaaS (Backup as a Service)
+ 
+Provides automation for configuring and managing Commvault backup protection through HPE Morpheus Enterprise using reusable Catalog Items, Forms, Workflows, Tasks, and Option Lists.
+ 
+The `baas` directory contains:
+ 
+* Native Morpheus exported resources (`.scribe`)
+* Manual implementation scripts
+* Deployment documentation (`README.md`)
+* Catalog Items, Forms, Workflows, Tasks, and Option Lists
+For implementation and deployment instructions, refer to:
+ 
+```
+baas/README.md
+```
+
 ---
 
 ## Repository Organization
