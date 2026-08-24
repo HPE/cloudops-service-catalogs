@@ -205,17 +205,15 @@ After importing the resources, review the BaaS configuration for environment-spe
 
 The BaaS automation is designed to retrieve the following values dynamically:
 
-- Morpheus appliance URL
-- Morpheus API authorization
 - Commvault host
 - Commvault CommCell
 - Commvault username
 - Commvault password
 - Commvault host resolution IP
 
-These values should be supplied through Morpheus variables or Cypher secrets rather than hardcoded in the repository.
+These values should be supplied through Cypher secrets rather than hardcoded in the repository.
 
-> **Important:** Do not replace the Morpheus or Commvault Cypher references with hardcoded credentials, passwords, API tokens, or private IP addresses.
+> **Important:** Do not replace the Commvault Cypher references with hardcoded credentials, passwords, API tokens, or private IP addresses.
 
 ## Create the BaaS Catalog Item
 
