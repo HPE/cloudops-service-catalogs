@@ -247,18 +247,6 @@ Click **Configure**.
 
 In the Configure section, select all random values for the instance configuration.
 
-The base instance configuration should include the instance and user group settings:
-
-```json
-{
-  "instance": {
-    "userGroup": {
-      "id": ""
-    }
-  }
-}
-```
-
 ### Step 4 - Select and Configure Form
 
 Select the form: **VM Provisioning with Backup Form**
