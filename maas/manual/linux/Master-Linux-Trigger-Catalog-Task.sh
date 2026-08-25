@@ -2,9 +2,14 @@
 # SPDX-FileCopyrightText: Copyright Hewlett Packard Enterprise Development LP
 set -euo pipefail
 
-MORPHEUS_URL="<%=cypher.read('secret/morpheus-url')%>"
+MORPHEUS_HOST_RAW="<%=morpheus.applianceUrl%>"
+MORPHEUS_HOST="${MORPHEUS_HOST_RAW#https://}"
+MORPHEUS_HOST="${MORPHEUS_HOST#http://}"
+MORPHEUS_HOST="${MORPHEUS_HOST%/}"
+
 API_TOKEN="<%=morpheus.apiAccessToken%>"
-TASK_ID="<TASK_ID>"    # Replace with the imported Morpheus Task ID
+
+TASK_ID="<TASK_ID>"
 
 INSTID="<%=customOptions.instid%>"
 
@@ -24,7 +29,7 @@ fi
 echo "Using Instance ID: $INSTANCE_ID"
 
 curl -k -X POST \
-  "$MORPHEUS_URL/api/tasks/$TASK_ID/execute" \
+  "https://${MORPHEUS_HOST}/api/tasks/${TASK_ID}/execute" \
   -H "Authorization: Bearer $API_TOKEN" \
   -H "Content-Type: application/json" \
   -d "{

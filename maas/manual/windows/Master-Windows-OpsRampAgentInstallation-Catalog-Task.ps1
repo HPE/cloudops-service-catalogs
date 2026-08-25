@@ -111,8 +111,6 @@ $SERVER_URL     = "<%=cypher.read('secret/url')%>"
 $INTEGRATION_ID = "<%=cypher.read('secret/Integration-id')%>"
 $LOG_VERIFY     = "false"
 
-Write-Host "CLIENT_ID = $CLIENT_ID"
-
 # -------------------------------------------------------
 # 6. DOWNLOAD MSI
 # -------------------------------------------------------

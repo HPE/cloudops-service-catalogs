@@ -11,7 +11,7 @@ INTEGRATION_ID="<%=cypher.read('secret/Integration-id')%>"
 LOG_VERIFY="false"
 
 DEB_URL="<%=cypher.read('secret/opsramp/linux/agent-download-url')%>"
-DEB_FILE="/tmp/opsramp-agent_20.0.0-1_amd64.deb"
+DEB_FILE="/tmp/opsramp-agent.deb"
 
 MAX_WAIT=120
 WAIT_INTERVAL=10
