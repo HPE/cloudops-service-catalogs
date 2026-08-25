@@ -1,0 +1,9 @@
+resource "task-set" "Master-Linux-OpsRampAgentInstallation-Wf" {
+  name = "Master-Linux-OpsRampAgentInstallation-Wf"
+  uuid = "cbae923e-d1c2-4df8-af7a-06e2c308fc64"
+  dateCreated = "2026-06-09T10:00:34.000Z"
+  lastUpdated = "2026-08-25T21:07:58.000Z"
+  taskSetTasks = [ { uuid = "0df609db-8c62-4cbd-a995-09df07ad2a2b" } ]
+  taskSetType = "operation"
+  visibility = "public"
+}

@@ -1,0 +1,5 @@
+resource "task-set-task" "0df609db-8c62-4cbd-a995-09df07ad2a2b" {
+  uuid = "0df609db-8c62-4cbd-a995-09df07ad2a2b"
+  task = { name = "Master-Linux-Trigger-Catalog-Task" }
+  taskPhase = "operation"
+}
