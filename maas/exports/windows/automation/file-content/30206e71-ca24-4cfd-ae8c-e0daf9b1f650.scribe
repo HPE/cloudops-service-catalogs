@@ -1,0 +1,42 @@
+resource "file-content" "30206e71-ca24-4cfd-ae8c-e0daf9b1f650" {
+  uuid = "30206e71-ca24-4cfd-ae8c-e0daf9b1f650"
+  content = <<EOFSCRIBE
+#!/bin/bash
+set -euo pipefail
+
+MORPHEUS_HOST_RAW="<%=morpheus.applianceUrl%>"
+MORPHEUS_HOST="${MORPHEUS_HOST_RAW#https://}"
+MORPHEUS_HOST="${MORPHEUS_HOST#http://}"
+MORPHEUS_HOST="${MORPHEUS_HOST%/}"
+
+API_TOKEN="<%=morpheus.apiAccessToken%>"
+TASK_ID="<TASK_ID>"
+
+INSTID="<%=customOptions.instid%>"
+
+# Determine which instance ID to use
+if [[ -n "$INSTID" ]]; then
+  INSTANCE_ID="$INSTID"
+else
+  echo "ERROR: No Instance ID provided"
+  exit 1
+fi
+
+echo "Using Instance ID: $INSTANCE_ID"
+
+curl -k -X POST \
+  "https://${MORPHEUS_HOST}/api/tasks/${TASK_ID}/execute" \
+  -H "Authorization: Bearer $API_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d "{
+        \"job\": {
+          \"targetType\": \"instance\",
+          \"instances\": [$INSTANCE_ID]
+        }
+      }" | jq .
+
+echo "Task execution request sent."
+EOFSCRIBE
+  dateCreated = "2026-06-09T10:05:43.000Z"
+  lastUpdated = "2026-08-25T21:00:15.000Z"
+}
