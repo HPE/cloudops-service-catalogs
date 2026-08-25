@@ -113,7 +113,6 @@ Create the following Cypher secrets using the exact key names shown below.
 | `secret/client-id` | OpsRamp Client ID (Windows only) |
 | `secret/opsramp/linux/agent-download-url` | Linux Agent download URL from Morpheus Archives |
 | `secret/opsramp/windows/agent-download-url` | Windows Agent download URL from Morpheus Archives |
-| `secret/morpheus-url` | Morpheus Appliance URL |
 
 > Contact your OpsRamp administrator to obtain the required OpsRamp credentials.
 
