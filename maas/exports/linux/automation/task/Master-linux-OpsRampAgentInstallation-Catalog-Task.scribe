@@ -1,0 +1,16 @@
+resource "task" "Master-linux-OpsRampAgentInstallation-Catalog-Task" {
+  name = "Master-linux-OpsRampAgentInstallation-Catalog-Task"
+  uuid = "0e22e839-8431-480b-b499-2ada41c247ce"
+  dateCreated = "2026-06-10T15:03:28.000Z"
+  executeTarget = "resource"
+  lastUpdated = "2026-08-25T21:11:11.000Z"
+  options = [
+    {
+      content = { uuid = "ad0dc516-c42d-45f2-b025-842d02402811" }
+      optionType = { code = "script" }
+    },
+    { optionType = { code = "shell.sudo" }, value = "on" }
+  ]
+  taskType = { code = "script" }
+  visibility = "public"
+}
