@@ -1,0 +1,10 @@
+// SPDX-FileCopyrightText: Copyright Hewlett Packard Enterprise Development LP
+
+resource "task-set" "WF:001 CV Backup" {
+  name = "WF:001 CV Backup"
+  uuid = "976fc0fc-314b-491d-8ffc-143f3fe4b9f0"
+  dateCreated = "2026-07-29T09:33:50.000Z"
+  lastUpdated = "2026-07-29T09:33:50.000Z"
+  taskSetTasks = [ { uuid = "19f9f77d-38b6-439c-a3a2-540846423d41" } ]
+  visibility = "public"
+}
