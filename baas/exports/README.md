@@ -68,7 +68,7 @@ Configure the repository using the following values:
 |---|---|
 | Name | `cloudops-service-catalogs` |
 | Git URL | `https://github.com/HPE/cloudops-service-catalogs.git` |
-| Branch | `feature/baas-reference-architecture` |
+| Branch | `main` |
 | Username | GitHub Username |
 | Password / Personal Access Token | GitHub Personal Access Token |
 | Enable Git Caching | Enabled |
